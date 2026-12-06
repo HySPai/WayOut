@@ -1,0 +1,6565 @@
+fileFormatVersion: 2
+guid: 2a879601e7908e24191ee26f61645e5e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5026157256756471401
+    second: WayOutFont_0
+  - first:
+      213: -130209721526142250
+    second: WayOutFont_1
+  - first:
+      213: -4248710624080572672
+    second: WayOutFont_2
+  - first:
+      213: -3835698241960585034
+    second: WayOutFont_3
+  - first:
+      213: 1626623307218233137
+    second: WayOutFont_4
+  - first:
+      213: 7928877838449352743
+    second: WayOutFont_5
+  - first:
+      213: -745986927275240971
+    second: WayOutFont_6
+  - first:
+      213: 1788433623342348820
+    second: WayOutFont_7
+  - first:
+      213: 2995861739429662562
+    second: WayOutFont_8
+  - first:
+      213: 5888621332577765069
+    second: WayOutFont_9
+  - first:
+      213: 5077284298611697193
+    second: WayOutFont_10
+  - first:
+      213: 6289111252680136304
+    second: WayOutFont_11
+  - first:
+      213: 4275862101193101072
+    second: WayOutFont_12
+  - first:
+      213: -74325227653129143
+    second: WayOutFont_13
+  - first:
+      213: 707370616146464472
+    second: WayOutFont_14
+  - first:
+      213: -5447651127384514710
+    second: WayOutFont_15
+  - first:
+      213: -8026678770759406076
+    second: WayOutFont_16
+  - first:
+      213: 1267669089894420892
+    second: WayOutFont_17
+  - first:
+      213: 7186082728779152399
+    second: WayOutFont_18
+  - first:
+      213: -1691463478421066842
+    second: WayOutFont_19
+  - first:
+      213: -7192750272379729841
+    second: WayOutFont_20
+  - first:
+      213: 3336541848538728668
+    second: WayOutFont_21
+  - first:
+      213: -2933047479742587740
+    second: WayOutFont_22
+  - first:
+      213: -8339591898742575506
+    second: WayOutFont_23
+  - first:
+      213: -2943294247435904511
+    second: WayOutFont_24
+  - first:
+      213: 4338080312086811706
+    second: WayOutFont_25
+  - first:
+      213: -6956909013967109029
+    second: WayOutFont_26
+  - first:
+      213: -8551614676791578346
+    second: WayOutFont_27
+  - first:
+      213: -6105766710234781572
+    second: WayOutFont_28
+  - first:
+      213: 6714496610837672037
+    second: WayOutFont_29
+  - first:
+      213: -6332294669565940
+    second: WayOutFont_30
+  - first:
+      213: -6799356588575303003
+    second: WayOutFont_31
+  - first:
+      213: 7897535642604704738
+    second: WayOutFont_32
+  - first:
+      213: -8060186479486516452
+    second: WayOutFont_33
+  - first:
+      213: -3109561316188047050
+    second: WayOutFont_34
+  - first:
+      213: -3936318905546807946
+    second: WayOutFont_35
+  - first:
+      213: 5094313814489875648
+    second: WayOutFont_36
+  - first:
+      213: 2278922948176935813
+    second: WayOutFont_37
+  - first:
+      213: 7367803528643601395
+    second: WayOutFont_38
+  - first:
+      213: -3767023494252147574
+    second: WayOutFont_39
+  - first:
+      213: -4527824594869515102
+    second: WayOutFont_40
+  - first:
+      213: -3865017716898238381
+    second: WayOutFont_41
+  - first:
+      213: 1317458693340989859
+    second: WayOutFont_42
+  - first:
+      213: 8227786048374034254
+    second: WayOutFont_43
+  - first:
+      213: -1150954195391396817
+    second: WayOutFont_44
+  - first:
+      213: 1360129767553634052
+    second: WayOutFont_45
+  - first:
+      213: -4225674119422990712
+    second: WayOutFont_46
+  - first:
+      213: 2738463378196390409
+    second: WayOutFont_47
+  - first:
+      213: -4066540152876041142
+    second: WayOutFont_48
+  - first:
+      213: 2560334804499191119
+    second: WayOutFont_49
+  - first:
+      213: 8295055324643597707
+    second: WayOutFont_50
+  - first:
+      213: 2366952819848968908
+    second: WayOutFont_51
+  - first:
+      213: -1438426585584640335
+    second: WayOutFont_52
+  - first:
+      213: -1046288300755453927
+    second: WayOutFont_53
+  - first:
+      213: -2701575515423772090
+    second: WayOutFont_54
+  - first:
+      213: 7940418196383461754
+    second: WayOutFont_55
+  - first:
+      213: 2188276273661192487
+    second: WayOutFont_56
+  - first:
+      213: 1165236472864583123
+    second: WayOutFont_57
+  - first:
+      213: 4932856393709396648
+    second: WayOutFont_58
+  - first:
+      213: -8823948627694803479
+    second: WayOutFont_59
+  - first:
+      213: 2373713266935350931
+    second: WayOutFont_60
+  - first:
+      213: -7736400008237528821
+    second: WayOutFont_61
+  - first:
+      213: 3988887062622803503
+    second: WayOutFont_62
+  - first:
+      213: -141060190642219223
+    second: WayOutFont_63
+  - first:
+      213: -2797159625924520289
+    second: WayOutFont_64
+  - first:
+      213: -2075698509194020080
+    second: WayOutFont_65
+  - first:
+      213: 6683483109236785919
+    second: WayOutFont_66
+  - first:
+      213: 5830787326158575412
+    second: WayOutFont_67
+  - first:
+      213: 4942922523523673000
+    second: WayOutFont_68
+  - first:
+      213: -3045001975798362207
+    second: WayOutFont_69
+  - first:
+      213: -2350915101469485136
+    second: WayOutFont_70
+  - first:
+      213: -6360385799345096933
+    second: WayOutFont_71
+  - first:
+      213: 3945079579329516653
+    second: WayOutFont_72
+  - first:
+      213: -5640972200607745276
+    second: WayOutFont_73
+  - first:
+      213: 722864140408794876
+    second: WayOutFont_74
+  - first:
+      213: 8290472377903425710
+    second: WayOutFont_75
+  - first:
+      213: 9116867995713577182
+    second: WayOutFont_76
+  - first:
+      213: 7848027044817561461
+    second: WayOutFont_77
+  - first:
+      213: -724599465414415276
+    second: WayOutFont_78
+  - first:
+      213: -732969781136593287
+    second: WayOutFont_79
+  - first:
+      213: 8962237255572874664
+    second: WayOutFont_80
+  - first:
+      213: 335557694514683739
+    second: WayOutFont_81
+  - first:
+      213: -4929147616478675676
+    second: WayOutFont_82
+  - first:
+      213: -6634748017146164140
+    second: WayOutFont_83
+  - first:
+      213: -3107117079176165128
+    second: WayOutFont_84
+  - first:
+      213: 5943423438760008398
+    second: WayOutFont_85
+  - first:
+      213: 5086825379562583008
+    second: WayOutFont_86
+  - first:
+      213: 8775078571308844982
+    second: WayOutFont_87
+  - first:
+      213: 4918838441711127450
+    second: WayOutFont_88
+  - first:
+      213: -2138317963117356730
+    second: WayOutFont_89
+  - first:
+      213: -4323803984924361147
+    second: WayOutFont_90
+  - first:
+      213: 8845283300428801087
+    second: WayOutFont_91
+  - first:
+      213: 8305984717962112238
+    second: WayOutFont_92
+  - first:
+      213: -7310358350994502250
+    second: WayOutFont_93
+  - first:
+      213: 3337638751825294243
+    second: WayOutFont_94
+  - first:
+      213: 2309321217435247472
+    second: WayOutFont_95
+  - first:
+      213: -4336236402433699147
+    second: WayOutFont_96
+  - first:
+      213: -8026436943553895743
+    second: WayOutFont_97
+  - first:
+      213: -6929077017771726843
+    second: WayOutFont_98
+  - first:
+      213: 8842733236558872062
+    second: WayOutFont_99
+  - first:
+      213: 4453732531605371753
+    second: WayOutFont_100
+  - first:
+      213: 4245111609769328035
+    second: WayOutFont_101
+  - first:
+      213: 5538687936245520935
+    second: WayOutFont_102
+  - first:
+      213: -4268389449559137651
+    second: WayOutFont_103
+  - first:
+      213: -7399885494348894349
+    second: WayOutFont_104
+  - first:
+      213: 1213926454371410855
+    second: WayOutFont_105
+  - first:
+      213: 3462998959023576145
+    second: WayOutFont_106
+  - first:
+      213: -8200887957999046961
+    second: WayOutFont_107
+  - first:
+      213: 2313689128793679170
+    second: WayOutFont_108
+  - first:
+      213: -4350223189327674930
+    second: WayOutFont_109
+  - first:
+      213: -7510692465578331701
+    second: WayOutFont_110
+  - first:
+      213: 8807801510590401542
+    second: WayOutFont_111
+  - first:
+      213: -4868091835653271663
+    second: WayOutFont_112
+  - first:
+      213: -6496197310359747730
+    second: WayOutFont_113
+  - first:
+      213: 5166520189553715762
+    second: WayOutFont_114
+  - first:
+      213: -3570878112998520732
+    second: WayOutFont_115
+  - first:
+      213: -7750680568070124997
+    second: WayOutFont_116
+  - first:
+      213: -7520692366864466503
+    second: WayOutFont_117
+  - first:
+      213: 3742237843799097061
+    second: WayOutFont_118
+  - first:
+      213: -5201740707951584454
+    second: WayOutFont_119
+  - first:
+      213: -1547540372391381713
+    second: WayOutFont_120
+  - first:
+      213: 7955332720867993726
+    second: WayOutFont_121
+  - first:
+      213: 7987537680753585623
+    second: WayOutFont_122
+  - first:
+      213: 7876911002708022014
+    second: WayOutFont_123
+  - first:
+      213: 5861857707156761110
+    second: WayOutFont_124
+  - first:
+      213: 3367355954940745684
+    second: WayOutFont_125
+  - first:
+      213: 1979004747143669705
+    second: WayOutFont_126
+  - first:
+      213: -6932337026375105801
+    second: WayOutFont_127
+  - first:
+      213: -4447109407808874697
+    second: WayOutFont_128
+  - first:
+      213: -2595229534373603312
+    second: WayOutFont_129
+  - first:
+      213: 4943485205441660792
+    second: WayOutFont_130
+  - first:
+      213: 4653845820873908535
+    second: WayOutFont_131
+  - first:
+      213: -4241940393086387652
+    second: WayOutFont_132
+  - first:
+      213: 9007376793480805119
+    second: WayOutFont_133
+  - first:
+      213: -3237555937316797248
+    second: WayOutFont_134
+  - first:
+      213: 76975259913413754
+    second: WayOutFont_135
+  - first:
+      213: 7118295936676881971
+    second: WayOutFont_136
+  - first:
+      213: 6357142378232117108
+    second: WayOutFont_137
+  - first:
+      213: -5566305444262356276
+    second: WayOutFont_138
+  - first:
+      213: 5721456337233948937
+    second: WayOutFont_139
+  - first:
+      213: 5941996702124905729
+    second: WayOutFont_140
+  - first:
+      213: -1492015123633052570
+    second: WayOutFont_141
+  - first:
+      213: -6076910058379424136
+    second: WayOutFont_142
+  - first:
+      213: 2425279166015555240
+    second: WayOutFont_143
+  - first:
+      213: -495821789129381947
+    second: WayOutFont_144
+  - first:
+      213: 476248829733825796
+    second: WayOutFont_145
+  - first:
+      213: 7638674588748659472
+    second: WayOutFont_146
+  - first:
+      213: 2977229733306995474
+    second: WayOutFont_147
+  - first:
+      213: -9083086507157641141
+    second: WayOutFont_148
+  - first:
+      213: 7040807121556657066
+    second: WayOutFont_149
+  - first:
+      213: -6590558889286708972
+    second: WayOutFont_150
+  - first:
+      213: 1713112651716464483
+    second: WayOutFont_151
+  - first:
+      213: -4511534842341112909
+    second: WayOutFont_152
+  - first:
+      213: -347204465212254957
+    second: WayOutFont_153
+  - first:
+      213: -4305202521467614953
+    second: WayOutFont_154
+  - first:
+      213: 815401656051338627
+    second: WayOutFont_155
+  - first:
+      213: 6630812386257113682
+    second: WayOutFont_156
+  - first:
+      213: -5679072738866228868
+    second: WayOutFont_157
+  - first:
+      213: -7538405315384200723
+    second: WayOutFont_158
+  - first:
+      213: 6573938116988187423
+    second: WayOutFont_159
+  - first:
+      213: 3123179488135583179
+    second: WayOutFont_160
+  - first:
+      213: 5005624333438632224
+    second: WayOutFont_161
+  - first:
+      213: 4676484257587926390
+    second: WayOutFont_162
+  - first:
+      213: 4428790142663087930
+    second: WayOutFont_163
+  - first:
+      213: 6175562697789438026
+    second: WayOutFont_164
+  - first:
+      213: -5443871815797079898
+    second: WayOutFont_165
+  - first:
+      213: 873604652009640646
+    second: WayOutFont_166
+  - first:
+      213: -978984253885404213
+    second: WayOutFont_167
+  - first:
+      213: -3187972036564052403
+    second: WayOutFont_168
+  - first:
+      213: -5019311219450726392
+    second: WayOutFont_169
+  - first:
+      213: 8541051174900475443
+    second: WayOutFont_170
+  - first:
+      213: -2742373035851582429
+    second: WayOutFont_171
+  - first:
+      213: -5945417958586859384
+    second: WayOutFont_172
+  - first:
+      213: -9010114895236321576
+    second: WayOutFont_173
+  - first:
+      213: -5107594112173975474
+    second: WayOutFont_174
+  - first:
+      213: 7341395304449790834
+    second: WayOutFont_175
+  - first:
+      213: -3708691975614292656
+    second: WayOutFont_176
+  - first:
+      213: 8932112685252027308
+    second: WayOutFont_177
+  - first:
+      213: 6804748991892320913
+    second: WayOutFont_178
+  - first:
+      213: -3008222180255933681
+    second: WayOutFont_179
+  - first:
+      213: 3052494179466413362
+    second: WayOutFont_180
+  - first:
+      213: -389970531996815385
+    second: WayOutFont_181
+  - first:
+      213: -2331749159020105817
+    second: WayOutFont_182
+  - first:
+      213: 2181593541577976758
+    second: WayOutFont_183
+  - first:
+      213: 2469008945976702164
+    second: WayOutFont_184
+  - first:
+      213: 4649540790078836667
+    second: WayOutFont_185
+  - first:
+      213: 1799846606286515608
+    second: WayOutFont_186
+  - first:
+      213: -4838951960339516004
+    second: WayOutFont_187
+  - first:
+      213: 2297641632788409541
+    second: WayOutFont_188
+  - first:
+      213: -134776421813875395
+    second: WayOutFont_189
+  - first:
+      213: -7572040980340695036
+    second: WayOutFont_190
+  - first:
+      213: -5763444296676189251
+    second: WayOutFont_191
+  - first:
+      213: -3562503447640305131
+    second: WayOutFont_192
+  - first:
+      213: 4561490944540672900
+    second: WayOutFont_193
+  - first:
+      213: -242995391530284000
+    second: WayOutFont_194
+  - first:
+      213: 3546030468742829690
+    second: WayOutFont_195
+  - first:
+      213: -3965289262492403780
+    second: WayOutFont_196
+  - first:
+      213: 7609698330690842551
+    second: WayOutFont_197
+  - first:
+      213: -3232923923053450751
+    second: WayOutFont_198
+  - first:
+      213: 7457018902372747096
+    second: WayOutFont_199
+  - first:
+      213: -2693754908816552102
+    second: WayOutFont_200
+  - first:
+      213: 1835715242818871018
+    second: WayOutFont_201
+  - first:
+      213: -7000713229007478827
+    second: WayOutFont_202
+  - first:
+      213: 8250698279567515969
+    second: WayOutFont_203
+  - first:
+      213: -3762997152337236472
+    second: WayOutFont_204
+  - first:
+      213: -2754651384830008439
+    second: WayOutFont_205
+  - first:
+      213: -6860899693374599144
+    second: WayOutFont_206
+  - first:
+      213: -380766038156261406
+    second: WayOutFont_207
+  - first:
+      213: 1271260621823269577
+    second: WayOutFont_208
+  - first:
+      213: 2605725153421666644
+    second: WayOutFont_209
+  - first:
+      213: -1753409430520998346
+    second: WayOutFont_210
+  - first:
+      213: 7545509885243908444
+    second: WayOutFont_211
+  - first:
+      213: 7019794775851704612
+    second: WayOutFont_212
+  - first:
+      213: 4052588184278501657
+    second: WayOutFont_213
+  - first:
+      213: 4756947749808583427
+    second: WayOutFont_214
+  - first:
+      213: 6057495968039391268
+    second: WayOutFont_215
+  - first:
+      213: -6105222877299684871
+    second: WayOutFont_216
+  - first:
+      213: 4927591040022390471
+    second: WayOutFont_217
+  - first:
+      213: 1785288957882200512
+    second: WayOutFont_218
+  - first:
+      213: -6561419544652057146
+    second: WayOutFont_219
+  - first:
+      213: -8872523532235250748
+    second: WayOutFont_220
+  - first:
+      213: -3289104873630397429
+    second: WayOutFont_221
+  - first:
+      213: 175283841497472548
+    second: WayOutFont_222
+  - first:
+      213: 1596081146311922904
+    second: WayOutFont_223
+  - first:
+      213: -6340596002404270717
+    second: WayOutFont_224
+  - first:
+      213: -8671397206001856613
+    second: WayOutFont_225
+  - first:
+      213: 7507510848693663844
+    second: WayOutFont_226
+  - first:
+      213: 3258136639877729486
+    second: WayOutFont_227
+  - first:
+      213: -6286539163927460894
+    second: WayOutFont_228
+  - first:
+      213: 5684743469097093183
+    second: WayOutFont_229
+  - first:
+      213: 4561763728293995876
+    second: WayOutFont_230
+  - first:
+      213: -287306614929240968
+    second: WayOutFont_231
+  - first:
+      213: 3666546425373082446
+    second: WayOutFont_232
+  - first:
+      213: -4030059158643623407
+    second: WayOutFont_233
+  - first:
+      213: 5686804874420565966
+    second: WayOutFont_234
+  - first:
+      213: -3134374590907623011
+    second: WayOutFont_235
+  - first:
+      213: 5232934334210664328
+    second: WayOutFont_236
+  - first:
+      213: 5877595982637038432
+    second: WayOutFont_237
+  - first:
+      213: 1431147879431926449
+    second: WayOutFont_238
+  - first:
+      213: 5120705280711333620
+    second: WayOutFont_239
+  - first:
+      213: -4889602773073867938
+    second: WayOutFont_240
+  - first:
+      213: -672763135624009516
+    second: WayOutFont_241
+  - first:
+      213: 3280850855335690893
+    second: WayOutFont_242
+  - first:
+      213: -8855199793394308304
+    second: WayOutFont_243
+  - first:
+      213: 3104304679031214652
+    second: WayOutFont_244
+  - first:
+      213: -5918572485934848035
+    second: WayOutFont_245
+  - first:
+      213: -5261964657626529006
+    second: WayOutFont_246
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 48
+    textureCompression: 1
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 48
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WayOutFont_0
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1978
+        width: 17
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 966a832356f70c540800000000000000
+      internalID: 5026157256756471401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_1
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 2006
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dab12ab2f6613ef0800000000000000
+      internalID: -130209721526142250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_2
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 1978
+        width: 39
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00fcf32b23c8905c0800000000000000
+      internalID: -4248710624080572672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_3
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 1972
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b8595675ccd4cac0800000000000000
+      internalID: -3835698241960585034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_4
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 1977
+        width: 45
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1372d1a974de29610800000000000000
+      internalID: 1626623307218233137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_5
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 1977
+        width: 43
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 720ad349268090e60800000000000000
+      internalID: 7928877838449352743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_6
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 2005
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f19ca097d8b5a5f0800000000000000
+      internalID: -745986927275240971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_7
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 1966
+        width: 24
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41a7fa7a7eac1d810800000000000000
+      internalID: 1788433623342348820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_8
+      rect:
+        serializedVersion: 2
+        x: 594
+        y: 1966
+        width: 25
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f83e61160739920800000000000000
+      internalID: 2995861739429662562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_9
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 1993
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc6c51917e598b150800000000000000
+      internalID: 5888621332577765069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_10
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 1981
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9262b624b23267640800000000000000
+      internalID: 5077284298611697193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_11
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 1991
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07659e8fc59674750800000000000000
+      internalID: 6289111252680136304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_12
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 1975
+        width: 31
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f8b223de9e65b30800000000000000
+      internalID: 4275862101193101072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_13
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 1969
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94c92e76991f7fef0800000000000000
+      internalID: -74325227653129143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_14
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 1978
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de85fbd3d511d900800000000000000
+      internalID: 707370616146464472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_15
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1890
+        width: 36
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f5dfb992e0664b0800000000000000
+      internalID: -5447651127384514710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_16
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 1891
+        width: 25
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40e67b66f228b9090800000000000000
+      internalID: -8026678770759406076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_17
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 1891
+        width: 36
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9156e3225aa79110800000000000000
+      internalID: 1267669089894420892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_18
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 1890
+        width: 37
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0c73771b281ab360800000000000000
+      internalID: 7186082728779152399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_19
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 1891
+        width: 38
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ab6a2a9de6b688e0800000000000000
+      internalID: -1691463478421066842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_20
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 1890
+        width: 35
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4846b07cb73e2c90800000000000000
+      internalID: -7192750272379729841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_21
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 1890
+        width: 37
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd8406c2227cd4e20800000000000000
+      internalID: 3336541848538728668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_22
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 1891
+        width: 37
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ac969c6bd8bb47d0800000000000000
+      internalID: -2933047479742587740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_23
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 1890
+        width: 36
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6e29b76a51d34c80800000000000000
+      internalID: -8339591898742575506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_24
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 1890
+        width: 36
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10ad128e9715727d0800000000000000
+      internalID: -2943294247435904511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_25
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 1915
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a34dc094f05f33c30800000000000000
+      internalID: 4338080312086811706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_26
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 1915
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5407cf6c18147f90800000000000000
+      internalID: -6956909013967109029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_27
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 1892
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61132d582cf825980800000000000000
+      internalID: -8551614676791578346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_28
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 1899
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c78ec0bd685f34ba0800000000000000
+      internalID: -6105766710234781572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_29
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 1892
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5603b86b71fae2d50800000000000000
+      internalID: 6714496610837672037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_30
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 1891
+        width: 35
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c008b91cfc089eff0800000000000000
+      internalID: -6332294669565940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_31
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 1891
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aad1cc0535d3a1a0800000000000000
+      internalID: -6799356588575303003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_32
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 1882
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e39072f2dea99d60800000000000000
+      internalID: 7897535642604704738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_33
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1792
+        width: 55
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c13ccc20a17742090800000000000000
+      internalID: -8060186479486516452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_34
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 1804
+        width: 44
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 639b055457e98d4d0800000000000000
+      internalID: -3109561316188047050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_35
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 1804
+        width: 39
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6756a389fc26f59c0800000000000000
+      internalID: -3936318905546807946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_36
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 1803
+        width: 40
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c4c8076c63a2b640800000000000000
+      internalID: 5094313814489875648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_37
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 1804
+        width: 40
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58b729cd85c50af10800000000000000
+      internalID: 2278922948176935813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_38
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 1804
+        width: 36
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f3eba3e542bf3660800000000000000
+      internalID: 7367803528643601395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_39
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 1804
+        width: 37
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8ccc8c2718d8bbc0800000000000000
+      internalID: -3767023494252147574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_40
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 1803
+        width: 41
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ac8689358fe921c0800000000000000
+      internalID: -4527824594869515102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_41
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 1804
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35070bd3dd2bc5ac0800000000000000
+      internalID: -3865017716898238381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_42
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 1804
+        width: 17
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a907de83bd884210800000000000000
+      internalID: 1317458693340989859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_43
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 1803
+        width: 36
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4fcf3d71d7fe2270800000000000000
+      internalID: 8227786048374034254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_44
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 1804
+        width: 42
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2443fed14df600f0800000000000000
+      internalID: -1150954195391396817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_45
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 1804
+        width: 35
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f087b31d620e210800000000000000
+      internalID: 1360129767553634052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_46
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 1804
+        width: 51
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8862b37e6c36b55c0800000000000000
+      internalID: -4225674119422990712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_47
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 1804
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 902efc7fee9f00620800000000000000
+      internalID: 2738463378196390409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_48
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 1803
+        width: 42
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4cf5f2c64fb097c0800000000000000
+      internalID: -4066540152876041142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_49
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1717
+        width: 40
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f455e3080f2288320800000000000000
+      internalID: 2560334804499191119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_50
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 1711
+        width: 44
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d18916ed4fd1370800000000000000
+      internalID: 8295055324643597707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_51
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 1717
+        width: 41
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccaf43b8c0b19d020800000000000000
+      internalID: 2366952819848968908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_52
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 1716
+        width: 40
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bedfba34aea90ce0800000000000000
+      internalID: -1438426585584640335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_53
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 1717
+        width: 40
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 918f2dc7556da71f0800000000000000
+      internalID: -1046288300755453927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_54
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 1716
+        width: 41
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 642f54dd163128ad0800000000000000
+      internalID: -2701575515423772090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_55
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 1717
+        width: 44
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a71fb7b8748023e60800000000000000
+      internalID: 7940418196383461754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_56
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 1717
+        width: 57
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 729adf94da15e5e10800000000000000
+      internalID: 2188276273661192487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_57
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 1717
+        width: 44
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd2c6cf560cb2010800000000000000
+      internalID: 1165236472864583123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_58
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 1717
+        width: 44
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a2201331c6057440800000000000000
+      internalID: 4932856393709396648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_59
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 1717
+        width: 38
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e5a4f179790b8580800000000000000
+      internalID: -8823948627694803479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_60
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 1708
+        width: 21
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 396405ac3af11f020800000000000000
+      internalID: 2373713266935350931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_61
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 1714
+        width: 33
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b094ca48e29c2a490800000000000000
+      internalID: -7736400008237528821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_62
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 1708
+        width: 21
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2698c046af5b5730800000000000000
+      internalID: 3988887062622803503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_63
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 1737
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92752d4018ada0ef0800000000000000
+      internalID: -141060190642219223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_64
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 1711
+        width: 33
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9654b4e32e7e29d0800000000000000
+      internalID: -2797159625924520289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_65
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 1663
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01bbea21433a133e0800000000000000
+      internalID: -2075698509194020080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_66
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1629
+        width: 36
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff2c16c2a7080cc50800000000000000
+      internalID: 6683483109236785919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_67
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 1629
+        width: 35
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43718882e2e1be050800000000000000
+      internalID: 5830787326158575412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_68
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 1629
+        width: 35
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8abe7eea8d9c89440800000000000000
+      internalID: 4942922523523673000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_69
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 1629
+        width: 36
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1af0d2c06dafdb5d0800000000000000
+      internalID: -3045001975798362207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_70
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 1629
+        width: 35
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b75fcfbb2fdf5fd0800000000000000
+      internalID: -2350915101469485136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_71
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 1630
+        width: 29
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b17b89370de5bb7a0800000000000000
+      internalID: -6360385799345096933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_72
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 1618
+        width: 36
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d645598b9fcbfb630800000000000000
+      internalID: 3945079579329516653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_73
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 1630
+        width: 35
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40bfbe2bbad37b1b0800000000000000
+      internalID: -5640972200607745276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_74
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 1667
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe2fe51b11280a00800000000000000
+      internalID: 722864140408794876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_75
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 1630
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea82f11f3bcad0370800000000000000
+      internalID: 8290472377903425710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_76
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 1618
+        width: 23
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed0a2ac832f958e70800000000000000
+      internalID: 9116867995713577182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_77
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 1667
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5776202440bc9ec60800000000000000
+      internalID: 7848027044817561461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_78
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 1630
+        width: 36
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c298310a4b1f5f0800000000000000
+      internalID: -724599465414415276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_79
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 1630
+        width: 17
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97ee1441ed7f3d5f0800000000000000
+      internalID: -732969781136593287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_80
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 1630
+        width: 51
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a5613bcc43406c70800000000000000
+      internalID: 8962237255572874664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_81
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 1630
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5f523ff1f328a400800000000000000
+      internalID: 335557694514683739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_82
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 1629
+        width: 37
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42d335acb56289bb0800000000000000
+      internalID: -4929147616478675676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_83
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1532
+        width: 35
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c86cfa4d3ace3a0800000000000000
+      internalID: -6634748017146164140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_84
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 1532
+        width: 36
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f8c72c8a7d41e4d0800000000000000
+      internalID: -3107117079176165128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_85
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 1543
+        width: 25
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eca5501c0284b7250800000000000000
+      internalID: 5943423438760008398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_86
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 1542
+        width: 34
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e3f4474bb8089640800000000000000
+      internalID: 5086825379562583008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_87
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 1542
+        width: 26
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b7810fd77757c970800000000000000
+      internalID: 8775078571308844982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_88
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 1542
+        width: 35
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9b4ab96089334440800000000000000
+      internalID: 4918838441711127450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_89
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 1543
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6499d8f442b2352e0800000000000000
+      internalID: -2138317963117356730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_90
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 1543
+        width: 49
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54e3a282f23cef3c0800000000000000
+      internalID: -4323803984924361147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_91
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 1543
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f34e0c32c42c0ca70800000000000000
+      internalID: 8845283300428801087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_92
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 1531
+        width: 37
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eec64ff0819c44370800000000000000
+      internalID: 8305984717962112238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_93
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 1543
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69d892ccfc36c8a90800000000000000
+      internalID: -7310358350994502250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_94
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 1533
+        width: 25
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a3ff1fd2cca15e20800000000000000
+      internalID: 3337638751825294243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_95
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 1536
+        width: 14
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0732085796b5c0020800000000000000
+      internalID: 2309321217435247472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_96
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 1533
+        width: 26
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b252d267f792d3c0800000000000000
+      internalID: -4336236402433699147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_97
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 1553
+        width: 40
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c2e56f202e5c9090800000000000000
+      internalID: -8026436943553895743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_98
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 1542
+        width: 36
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 508a4660a29f6df90800000000000000
+      internalID: -6929077017771726843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_99
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1455
+        width: 36
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efdb1a02703b7ba70800000000000000
+      internalID: 8842733236558872062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_100
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 1455
+        width: 40
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96b70fef326decd30800000000000000
+      internalID: 4453732531605371753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_101
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 1455
+        width: 35
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3adff2c748aa9ea30800000000000000
+      internalID: 4245111609769328035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_102
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 1455
+        width: 37
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72ad7a1355f5ddc40800000000000000
+      internalID: 5538687936245520935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_103
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 1455
+        width: 42
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d82a0081962a3c4c0800000000000000
+      internalID: -4268389449559137651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_104
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 1455
+        width: 45
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37fa4c269535e4990800000000000000
+      internalID: -7399885494348894349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_105
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 1456
+        width: 44
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a3e148bdabb8d010800000000000000
+      internalID: 1213926454371410855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_106
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 1456
+        width: 44
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 154d52a943b0f0030800000000000000
+      internalID: 3462998959023576145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_107
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 1456
+        width: 43
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fce20b43ad7903e80800000000000000
+      internalID: -8200887957999046961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_108
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 1456
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2452e621100eb1020800000000000000
+      internalID: 2313689128793679170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_109
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 1455
+        width: 42
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec1057ace07e0a3c0800000000000000
+      internalID: -4350223189327674930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_110
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 1455
+        width: 49
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc13004fef8a4c790800000000000000
+      internalID: -7510692465578331701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_111
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 1455
+        width: 51
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60cc3e2eec89b3a70800000000000000
+      internalID: 8807801510590401542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_112
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 1455
+        width: 36
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f48e98440117cb0800000000000000
+      internalID: -4868091835653271663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_113
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 1455
+        width: 36
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e63c82de6fed8d5a0800000000000000
+      internalID: -6496197310359747730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_114
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 1455
+        width: 36
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23aab3f2dba23b740800000000000000
+      internalID: 5166520189553715762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_115
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 1368
+        width: 36
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 468818a8641b17ec0800000000000000
+      internalID: -3570878112998520732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_116
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1359
+        width: 36
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3a48a4961d007490800000000000000
+      internalID: -7750680568070124997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_117
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 1368
+        width: 36
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bd3d00832221a790800000000000000
+      internalID: -7520692366864466503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_118
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 1368
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ee3ba0ed791fe330800000000000000
+      internalID: 3742237843799097061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_119
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 1368
+        width: 36
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3b5bd8d264bfc7b0800000000000000
+      internalID: -5201740707951584454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_120
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 1368
+        width: 36
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2539040b38068ae0800000000000000
+      internalID: -1547540372391381713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_121
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 1359
+        width: 36
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e78e061e5f4076e60800000000000000
+      internalID: 7955332720867993726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_122
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 1368
+        width: 43
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dd6d5b633f69de60800000000000000
+      internalID: 7987537680753585623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_123
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 1368
+        width: 40
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef217c3c2d8605d60800000000000000
+      internalID: 7876911002708022014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_124
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 1368
+        width: 36
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61ae6f6f680895150800000000000000
+      internalID: 5861857707156761110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_125
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 1368
+        width: 43
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d71a8666604bbe20800000000000000
+      internalID: 3367355954940745684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_126
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 1359
+        width: 36
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c76f421556d67b10800000000000000
+      internalID: 1979004747143669705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_127
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 1368
+        width: 35
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f2cf9f14346bcf90800000000000000
+      internalID: -6932337026375105801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_128
+      rect:
+        serializedVersion: 2
+        x: 847
+        y: 1368
+        width: 35
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 737114e2e81b842c0800000000000000
+      internalID: -4447109407808874697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_129
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 1368
+        width: 35
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0181f051d74ebfbd0800000000000000
+      internalID: -2595229534373603312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_130
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 1368
+        width: 35
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 877cfb64a99ca9440800000000000000
+      internalID: 4943485205441660792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_131
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 1272
+        width: 35
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73120a0fd18c59040800000000000000
+      internalID: 4653845820873908535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_132
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 1281
+        width: 43
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3a74bfefa99125c0800000000000000
+      internalID: -4241940393086387652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_133
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 1281
+        width: 39
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa35857871a00d70800000000000000
+      internalID: 9007376793480805119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_134
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 1281
+        width: 35
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c486cf3704e113d0800000000000000
+      internalID: -3237555937316797248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_135
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 1281
+        width: 42
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a74e1af4798711100800000000000000
+      internalID: 76975259913413754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_136
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 1272
+        width: 35
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3366bb7a07449c260800000000000000
+      internalID: 7118295936676881971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_137
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 1282
+        width: 23
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4777b19bf4b193850800000000000000
+      internalID: 6357142378232117108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_138
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 1282
+        width: 20
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cca5b63a0b280c2b0800000000000000
+      internalID: -5566305444262356276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_139
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 1282
+        width: 29
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 901bcb2a932b66f40800000000000000
+      internalID: 5721456337233948937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_140
+      rect:
+        serializedVersion: 2
+        x: 598
+        y: 1282
+        width: 23
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10592beb486367250800000000000000
+      internalID: 5941996702124905729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_141
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 1319
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 664675c662c4b4be0800000000000000
+      internalID: -1492015123633052570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_142
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 1272
+        width: 17
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87ecb4eaf7a7aaba0800000000000000
+      internalID: -6076910058379424136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_143
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 1281
+        width: 37
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a643834d8258a120800000000000000
+      internalID: 2425279166015555240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_144
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 1281
+        width: 37
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c76b03b5bc7e19f0800000000000000
+      internalID: -495821789129381947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_145
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 1281
+        width: 37
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40deaf099c9fb9600800000000000000
+      internalID: 476248829733825796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_146
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 1281
+        width: 37
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01bba292116020a60800000000000000
+      internalID: 7638674588748659472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_147
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 1272
+        width: 37
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2139e7c1bae315920800000000000000
+      internalID: 2977229733306995474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_148
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1194
+        width: 43
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b48a9bc22f462f180800000000000000
+      internalID: -9083086507157641141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_149
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 1194
+        width: 41
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa3dc64f5c8f5b160800000000000000
+      internalID: 7040807121556657066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_150
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 1194
+        width: 37
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 411d5c4cb91a984a0800000000000000
+      internalID: -6590558889286708972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_151
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 1194
+        width: 44
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36f89c951e236c710800000000000000
+      internalID: 1713112651716464483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_152
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 1185
+        width: 37
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b3c57ac6fec361c0800000000000000
+      internalID: -4511534842341112909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_153
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 1194
+        width: 42
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3151892e06b7e2bf0800000000000000
+      internalID: -347204465212254957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_154
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 1194
+        width: 42
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7198ecddd19d044c0800000000000000
+      internalID: -4305202521467614953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_155
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 1194
+        width: 42
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38d843a6c73e05b00800000000000000
+      internalID: 815401656051338627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_156
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 1194
+        width: 42
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2529d17dbb0650c50800000000000000
+      internalID: 6630812386257113682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_157
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 1185
+        width: 42
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c71164ade61ef21b0800000000000000
+      internalID: -5679072738866228868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_158
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 1194
+        width: 35
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de1bb9b4e44326790800000000000000
+      internalID: -7538405315384200723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_159
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 1194
+        width: 35
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f133b7e13e15b3b50800000000000000
+      internalID: 6573938116988187423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_160
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 1194
+        width: 35
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc59b187233c75b20800000000000000
+      internalID: 3123179488135583179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_161
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 1194
+        width: 35
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02149a17fcc877540800000000000000
+      internalID: 5005624333438632224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_162
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 1185
+        width: 35
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6751c3bb7a536e040800000000000000
+      internalID: 4676484257587926390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_163
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 1194
+        width: 45
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a375f268b29367d30800000000000000
+      internalID: 4428790142663087930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_164
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1107
+        width: 45
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4874e9dd8104b550800000000000000
+      internalID: 6175562697789438026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_165
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 1107
+        width: 45
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a087a82d6b7374b0800000000000000
+      internalID: -5443871815797079898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_166
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 1107
+        width: 45
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c2d92d6dcaaf1c00800000000000000
+      internalID: 873604652009640646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_167
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 1098
+        width: 45
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcba57a0203f962f0800000000000000
+      internalID: -978984253885404213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_168
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 1096
+        width: 37
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4698b6c25c02c3d0800000000000000
+      internalID: -3187972036564052403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_169
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 1096
+        width: 37
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 808b1831a03d75ab0800000000000000
+      internalID: -5019311219450726392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_170
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 1096
+        width: 37
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33620688ac8e78670800000000000000
+      internalID: 8541051174900475443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_171
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 1096
+        width: 37
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 324f47ce04221f9d0800000000000000
+      internalID: -2742373035851582429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_172
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 1093
+        width: 37
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 880c339edd1ad7da0800000000000000
+      internalID: -5945417958586859384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_173
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 1108
+        width: 44
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8deabfb8d34a5f280800000000000000
+      internalID: -9010114895236321576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_174
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 1108
+        width: 44
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e485ef6573e2e19b0800000000000000
+      internalID: -5107594112173975474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_175
+      rect:
+        serializedVersion: 2
+        x: 714
+        y: 1108
+        width: 44
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 273537d0220e1e560800000000000000
+      internalID: 7341395304449790834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_176
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 1108
+        width: 44
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05d1b243c44188cc0800000000000000
+      internalID: -3708691975614292656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_177
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 1098
+        width: 44
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca32532b92d35fb70800000000000000
+      internalID: 8932112685252027308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_178
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 1108
+        width: 44
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 192707fa7235f6e50800000000000000
+      internalID: 6804748991892320913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_179
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 1108
+        width: 44
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0bd4648dd5a046d0800000000000000
+      internalID: -3008222180255933681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_180
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1021
+        width: 44
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2350b0e8843ac5a20800000000000000
+      internalID: 3052494179466413362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_181
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 1021
+        width: 44
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7efa5770edb869af0800000000000000
+      internalID: -389970531996815385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_182
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 1011
+        width: 44
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7af6a477e76f3afd0800000000000000
+      internalID: -2331749159020105817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_183
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 1021
+        width: 47
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bbaa0a74c3964e10800000000000000
+      internalID: 2181593541577976758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_184
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 1021
+        width: 44
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d4f3341e8ea34220800000000000000
+      internalID: 2469008945976702164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_185
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 1021
+        width: 44
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf8659d6bc768040800000000000000
+      internalID: 4649540790078836667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_186
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 1021
+        width: 47
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89d66e1d3f65af810800000000000000
+      internalID: 1799846606286515608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_187
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 1011
+        width: 44
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9578c674d698dcb0800000000000000
+      internalID: -4838951960339516004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_188
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 1021
+        width: 36
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cc608f34ecd2ef10800000000000000
+      internalID: 2297641632788409541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_189
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 1021
+        width: 36
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3d8fa5fe8d212ef0800000000000000
+      internalID: -134776421813875395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_190
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 1021
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 400a716c8d4bae690800000000000000
+      internalID: -7572040980340695036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_191
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 1021
+        width: 36
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbb5dddb2f12400b0800000000000000
+      internalID: -5763444296676189251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_192
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 1011
+        width: 36
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5129b444df17f8ec0800000000000000
+      internalID: -3562503447640305131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_193
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 1021
+        width: 43
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4830283a8dbad4f30800000000000000
+      internalID: 4561490944540672900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_194
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 1021
+        width: 40
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02cc7c59af4b0acf0800000000000000
+      internalID: -242995391530284000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_195
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 1021
+        width: 36
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a76d0247ce7063130800000000000000
+      internalID: 3546030468742829690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_196
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 934
+        width: 42
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb7387dbc6678f8c0800000000000000
+      internalID: -3965289262492403780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_197
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 924
+        width: 36
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bfe5b850541b9960800000000000000
+      internalID: 7609698330690842551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_198
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 934
+        width: 23
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10a698c12d85223d0800000000000000
+      internalID: -3232923923053450751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_199
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 934
+        width: 20
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8570d47ce27ac7760800000000000000
+      internalID: 7457018902372747096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_200
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 934
+        width: 29
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5f460cbe2cdd9ad0800000000000000
+      internalID: -2693754908816552102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_201
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 934
+        width: 23
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee1dfc8945c97910800000000000000
+      internalID: 1835715242818871018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_202
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 924
+        width: 18
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5df91aad86878de90800000000000000
+      internalID: -7000713229007478827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_203
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 933
+        width: 42
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1416c860f5e508270800000000000000
+      internalID: 8250698279567515969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_204
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 933
+        width: 42
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80ee124f60627cbc0800000000000000
+      internalID: -3762997152337236472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_205
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 933
+        width: 42
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9836b27092385c9d0800000000000000
+      internalID: -2754651384830008439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_206
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 933
+        width: 42
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81012d8541039c0a0800000000000000
+      internalID: -6860899693374599144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_207
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 924
+        width: 42
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e7c9214e4f37baf0800000000000000
+      internalID: -380766038156261406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_208
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 933
+        width: 46
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cad7b4dccc64a110800000000000000
+      internalID: 1271260621823269577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_209
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 933
+        width: 43
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 459aff7a835692420800000000000000
+      internalID: 2605725153421666644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_210
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 933
+        width: 42
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 636d9f3b963aaa7e0800000000000000
+      internalID: -1753409430520998346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_211
+      rect:
+        serializedVersion: 2
+        x: 970
+        y: 933
+        width: 46
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c516927434907b860800000000000000
+      internalID: 7545509885243908444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_212
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 837
+        width: 42
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 421a8caf7225b6160800000000000000
+      internalID: 7019794775851704612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_213
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 846
+        width: 49
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9198dd86b7fad3830800000000000000
+      internalID: 4052588184278501657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_214
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 846
+        width: 49
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3033f6a66c2140240800000000000000
+      internalID: 4756947749808583427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_215
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 846
+        width: 49
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 420595b2d7c801450800000000000000
+      internalID: 6057495968039391268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_216
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 846
+        width: 49
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f9c6f3d324e54ba0800000000000000
+      internalID: -6105222877299684871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_217
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 837
+        width: 49
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c6aee281f1526440800000000000000
+      internalID: 4927591040022390471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_218
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 846
+        width: 41
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c1fefb29de96c810800000000000000
+      internalID: 1785288957882200512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_219
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 846
+        width: 41
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c575b220b721f4a0800000000000000
+      internalID: -6561419544652057146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_220
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 846
+        width: 41
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c3e2d72bd67ed480800000000000000
+      internalID: -8872523532235250748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_221
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 846
+        width: 41
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0c014a3b80ca52d0800000000000000
+      internalID: -3289104873630397429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_222
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 837
+        width: 41
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e9253a9bbbe6200800000000000000
+      internalID: 175283841497472548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_223
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 846
+        width: 51
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d4de9e985b662610800000000000000
+      internalID: 1596081146311922904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_224
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 846
+        width: 51
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38d7e6c978da108a0800000000000000
+      internalID: -6340596002404270717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_225
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 846
+        width: 51
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9fc1f52f2209a780800000000000000
+      internalID: -8671397206001856613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_226
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 846
+        width: 51
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 468f6c32759003860800000000000000
+      internalID: 7507510848693663844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_227
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 837
+        width: 51
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eccc899f20a373d20800000000000000
+      internalID: 3258136639877729486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_228
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 760
+        width: 44
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e3c58b10f9b1c8a0800000000000000
+      internalID: -6286539163927460894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_229
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 760
+        width: 44
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3801cae01444ee40800000000000000
+      internalID: 5684743469097093183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_230
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 760
+        width: 44
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 465a93e01f3ae4f30800000000000000
+      internalID: 4561763728293995876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_231
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 760
+        width: 44
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87cc58be728430cf0800000000000000
+      internalID: -287306614929240968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_232
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 750
+        width: 44
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4347d43c8032e230800000000000000
+      internalID: 3666546425373082446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_233
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 788
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11abc312c8a5218c0800000000000000
+      internalID: -4030059158643623407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_234
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 788
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec73cce37e69bee40800000000000000
+      internalID: 5686804874420565966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_235
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 788
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d99d0fb8ae67084d0800000000000000
+      internalID: -3134374590907623011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_236
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 788
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 887629b3d0e1f9840800000000000000
+      internalID: 5232934334210664328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_237
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 776
+        width: 38
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06bf756c76a619150800000000000000
+      internalID: 5877595982637038432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_238
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 776
+        width: 45
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b2f79ee9657cd310800000000000000
+      internalID: 1431147879431926449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_239
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 773
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f614487256601740800000000000000
+      internalID: 5120705280711333620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_240
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 759
+        width: 48
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5bca222f24a42cb0800000000000000
+      internalID: -4889602773073867938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_241
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 785
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d8272b1e7dd9a6f0800000000000000
+      internalID: -672763135624009516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_242
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 766
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d820251687ce78d20800000000000000
+      internalID: 3280850855335690893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_243
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 760
+        width: 41
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03bae9b64b20c1580800000000000000
+      internalID: -8855199793394308304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_244
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 677
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c321d3488a4b41b20800000000000000
+      internalID: 3104304679031214652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_245
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 676
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd7e3769ea10ddda0800000000000000
+      internalID: -5918572485934848035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WayOutFont_246
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 677
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 213c281e50fb9f6b0800000000000000
+      internalID: -5261964657626529006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      WayOutFont_0: 5026157256756471401
+      WayOutFont_1: -130209721526142250
+      WayOutFont_10: 5077284298611697193
+      WayOutFont_100: 4453732531605371753
+      WayOutFont_101: 4245111609769328035
+      WayOutFont_102: 5538687936245520935
+      WayOutFont_103: -4268389449559137651
+      WayOutFont_104: -7399885494348894349
+      WayOutFont_105: 1213926454371410855
+      WayOutFont_106: 3462998959023576145
+      WayOutFont_107: -8200887957999046961
+      WayOutFont_108: 2313689128793679170
+      WayOutFont_109: -4350223189327674930
+      WayOutFont_11: 6289111252680136304
+      WayOutFont_110: -7510692465578331701
+      WayOutFont_111: 8807801510590401542
+      WayOutFont_112: -4868091835653271663
+      WayOutFont_113: -6496197310359747730
+      WayOutFont_114: 5166520189553715762
+      WayOutFont_115: -3570878112998520732
+      WayOutFont_116: -7750680568070124997
+      WayOutFont_117: -7520692366864466503
+      WayOutFont_118: 3742237843799097061
+      WayOutFont_119: -5201740707951584454
+      WayOutFont_12: 4275862101193101072
+      WayOutFont_120: -1547540372391381713
+      WayOutFont_121: 7955332720867993726
+      WayOutFont_122: 7987537680753585623
+      WayOutFont_123: 7876911002708022014
+      WayOutFont_124: 5861857707156761110
+      WayOutFont_125: 3367355954940745684
+      WayOutFont_126: 1979004747143669705
+      WayOutFont_127: -6932337026375105801
+      WayOutFont_128: -4447109407808874697
+      WayOutFont_129: -2595229534373603312
+      WayOutFont_13: -74325227653129143
+      WayOutFont_130: 4943485205441660792
+      WayOutFont_131: 4653845820873908535
+      WayOutFont_132: -4241940393086387652
+      WayOutFont_133: 9007376793480805119
+      WayOutFont_134: -3237555937316797248
+      WayOutFont_135: 76975259913413754
+      WayOutFont_136: 7118295936676881971
+      WayOutFont_137: 6357142378232117108
+      WayOutFont_138: -5566305444262356276
+      WayOutFont_139: 5721456337233948937
+      WayOutFont_14: 707370616146464472
+      WayOutFont_140: 5941996702124905729
+      WayOutFont_141: -1492015123633052570
+      WayOutFont_142: -6076910058379424136
+      WayOutFont_143: 2425279166015555240
+      WayOutFont_144: -495821789129381947
+      WayOutFont_145: 476248829733825796
+      WayOutFont_146: 7638674588748659472
+      WayOutFont_147: 2977229733306995474
+      WayOutFont_148: -9083086507157641141
+      WayOutFont_149: 7040807121556657066
+      WayOutFont_15: -5447651127384514710
+      WayOutFont_150: -6590558889286708972
+      WayOutFont_151: 1713112651716464483
+      WayOutFont_152: -4511534842341112909
+      WayOutFont_153: -347204465212254957
+      WayOutFont_154: -4305202521467614953
+      WayOutFont_155: 815401656051338627
+      WayOutFont_156: 6630812386257113682
+      WayOutFont_157: -5679072738866228868
+      WayOutFont_158: -7538405315384200723
+      WayOutFont_159: 6573938116988187423
+      WayOutFont_16: -8026678770759406076
+      WayOutFont_160: 3123179488135583179
+      WayOutFont_161: 5005624333438632224
+      WayOutFont_162: 4676484257587926390
+      WayOutFont_163: 4428790142663087930
+      WayOutFont_164: 6175562697789438026
+      WayOutFont_165: -5443871815797079898
+      WayOutFont_166: 873604652009640646
+      WayOutFont_167: -978984253885404213
+      WayOutFont_168: -3187972036564052403
+      WayOutFont_169: -5019311219450726392
+      WayOutFont_17: 1267669089894420892
+      WayOutFont_170: 8541051174900475443
+      WayOutFont_171: -2742373035851582429
+      WayOutFont_172: -5945417958586859384
+      WayOutFont_173: -9010114895236321576
+      WayOutFont_174: -5107594112173975474
+      WayOutFont_175: 7341395304449790834
+      WayOutFont_176: -3708691975614292656
+      WayOutFont_177: 8932112685252027308
+      WayOutFont_178: 6804748991892320913
+      WayOutFont_179: -3008222180255933681
+      WayOutFont_18: 7186082728779152399
+      WayOutFont_180: 3052494179466413362
+      WayOutFont_181: -389970531996815385
+      WayOutFont_182: -2331749159020105817
+      WayOutFont_183: 2181593541577976758
+      WayOutFont_184: 2469008945976702164
+      WayOutFont_185: 4649540790078836667
+      WayOutFont_186: 1799846606286515608
+      WayOutFont_187: -4838951960339516004
+      WayOutFont_188: 2297641632788409541
+      WayOutFont_189: -134776421813875395
+      WayOutFont_19: -1691463478421066842
+      WayOutFont_190: -7572040980340695036
+      WayOutFont_191: -5763444296676189251
+      WayOutFont_192: -3562503447640305131
+      WayOutFont_193: 4561490944540672900
+      WayOutFont_194: -242995391530284000
+      WayOutFont_195: 3546030468742829690
+      WayOutFont_196: -3965289262492403780
+      WayOutFont_197: 7609698330690842551
+      WayOutFont_198: -3232923923053450751
+      WayOutFont_199: 7457018902372747096
+      WayOutFont_2: -4248710624080572672
+      WayOutFont_20: -7192750272379729841
+      WayOutFont_200: -2693754908816552102
+      WayOutFont_201: 1835715242818871018
+      WayOutFont_202: -7000713229007478827
+      WayOutFont_203: 8250698279567515969
+      WayOutFont_204: -3762997152337236472
+      WayOutFont_205: -2754651384830008439
+      WayOutFont_206: -6860899693374599144
+      WayOutFont_207: -380766038156261406
+      WayOutFont_208: 1271260621823269577
+      WayOutFont_209: 2605725153421666644
+      WayOutFont_21: 3336541848538728668
+      WayOutFont_210: -1753409430520998346
+      WayOutFont_211: 7545509885243908444
+      WayOutFont_212: 7019794775851704612
+      WayOutFont_213: 4052588184278501657
+      WayOutFont_214: 4756947749808583427
+      WayOutFont_215: 6057495968039391268
+      WayOutFont_216: -6105222877299684871
+      WayOutFont_217: 4927591040022390471
+      WayOutFont_218: 1785288957882200512
+      WayOutFont_219: -6561419544652057146
+      WayOutFont_22: -2933047479742587740
+      WayOutFont_220: -8872523532235250748
+      WayOutFont_221: -3289104873630397429
+      WayOutFont_222: 175283841497472548
+      WayOutFont_223: 1596081146311922904
+      WayOutFont_224: -6340596002404270717
+      WayOutFont_225: -8671397206001856613
+      WayOutFont_226: 7507510848693663844
+      WayOutFont_227: 3258136639877729486
+      WayOutFont_228: -6286539163927460894
+      WayOutFont_229: 5684743469097093183
+      WayOutFont_23: -8339591898742575506
+      WayOutFont_230: 4561763728293995876
+      WayOutFont_231: -287306614929240968
+      WayOutFont_232: 3666546425373082446
+      WayOutFont_233: -4030059158643623407
+      WayOutFont_234: 5686804874420565966
+      WayOutFont_235: -3134374590907623011
+      WayOutFont_236: 5232934334210664328
+      WayOutFont_237: 5877595982637038432
+      WayOutFont_238: 1431147879431926449
+      WayOutFont_239: 5120705280711333620
+      WayOutFont_24: -2943294247435904511
+      WayOutFont_240: -4889602773073867938
+      WayOutFont_241: -672763135624009516
+      WayOutFont_242: 3280850855335690893
+      WayOutFont_243: -8855199793394308304
+      WayOutFont_244: 3104304679031214652
+      WayOutFont_245: -5918572485934848035
+      WayOutFont_246: -5261964657626529006
+      WayOutFont_25: 4338080312086811706
+      WayOutFont_26: -6956909013967109029
+      WayOutFont_27: -8551614676791578346
+      WayOutFont_28: -6105766710234781572
+      WayOutFont_29: 6714496610837672037
+      WayOutFont_3: -3835698241960585034
+      WayOutFont_30: -6332294669565940
+      WayOutFont_31: -6799356588575303003
+      WayOutFont_32: 7897535642604704738
+      WayOutFont_33: -8060186479486516452
+      WayOutFont_34: -3109561316188047050
+      WayOutFont_35: -3936318905546807946
+      WayOutFont_36: 5094313814489875648
+      WayOutFont_37: 2278922948176935813
+      WayOutFont_38: 7367803528643601395
+      WayOutFont_39: -3767023494252147574
+      WayOutFont_4: 1626623307218233137
+      WayOutFont_40: -4527824594869515102
+      WayOutFont_41: -3865017716898238381
+      WayOutFont_42: 1317458693340989859
+      WayOutFont_43: 8227786048374034254
+      WayOutFont_44: -1150954195391396817
+      WayOutFont_45: 1360129767553634052
+      WayOutFont_46: -4225674119422990712
+      WayOutFont_47: 2738463378196390409
+      WayOutFont_48: -4066540152876041142
+      WayOutFont_49: 2560334804499191119
+      WayOutFont_5: 7928877838449352743
+      WayOutFont_50: 8295055324643597707
+      WayOutFont_51: 2366952819848968908
+      WayOutFont_52: -1438426585584640335
+      WayOutFont_53: -1046288300755453927
+      WayOutFont_54: -2701575515423772090
+      WayOutFont_55: 7940418196383461754
+      WayOutFont_56: 2188276273661192487
+      WayOutFont_57: 1165236472864583123
+      WayOutFont_58: 4932856393709396648
+      WayOutFont_59: -8823948627694803479
+      WayOutFont_6: -745986927275240971
+      WayOutFont_60: 2373713266935350931
+      WayOutFont_61: -7736400008237528821
+      WayOutFont_62: 3988887062622803503
+      WayOutFont_63: -141060190642219223
+      WayOutFont_64: -2797159625924520289
+      WayOutFont_65: -2075698509194020080
+      WayOutFont_66: 6683483109236785919
+      WayOutFont_67: 5830787326158575412
+      WayOutFont_68: 4942922523523673000
+      WayOutFont_69: -3045001975798362207
+      WayOutFont_7: 1788433623342348820
+      WayOutFont_70: -2350915101469485136
+      WayOutFont_71: -6360385799345096933
+      WayOutFont_72: 3945079579329516653
+      WayOutFont_73: -5640972200607745276
+      WayOutFont_74: 722864140408794876
+      WayOutFont_75: 8290472377903425710
+      WayOutFont_76: 9116867995713577182
+      WayOutFont_77: 7848027044817561461
+      WayOutFont_78: -724599465414415276
+      WayOutFont_79: -732969781136593287
+      WayOutFont_8: 2995861739429662562
+      WayOutFont_80: 8962237255572874664
+      WayOutFont_81: 335557694514683739
+      WayOutFont_82: -4929147616478675676
+      WayOutFont_83: -6634748017146164140
+      WayOutFont_84: -3107117079176165128
+      WayOutFont_85: 5943423438760008398
+      WayOutFont_86: 5086825379562583008
+      WayOutFont_87: 8775078571308844982
+      WayOutFont_88: 4918838441711127450
+      WayOutFont_89: -2138317963117356730
+      WayOutFont_9: 5888621332577765069
+      WayOutFont_90: -4323803984924361147
+      WayOutFont_91: 8845283300428801087
+      WayOutFont_92: 8305984717962112238
+      WayOutFont_93: -7310358350994502250
+      WayOutFont_94: 3337638751825294243
+      WayOutFont_95: 2309321217435247472
+      WayOutFont_96: -4336236402433699147
+      WayOutFont_97: -8026436943553895743
+      WayOutFont_98: -6929077017771726843
+      WayOutFont_99: 8842733236558872062
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

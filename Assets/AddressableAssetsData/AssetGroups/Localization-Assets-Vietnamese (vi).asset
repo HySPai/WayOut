@@ -13,8 +13,6 @@ MonoBehaviour:
   m_Name: Localization-Assets-Vietnamese (vi)
   m_EditorClassIdentifier: 
   m_GroupName: Localization-Assets-Vietnamese (vi)
-  m_Data:
-    m_SerializedData: []
   m_GUID: 7809bea3d1e08ca449ae3b72dc96df16
   m_SerializeEntries:
   - m_GUID: c081d9082fd331841a5c02897b920a37

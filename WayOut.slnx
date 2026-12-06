@@ -1,0 +1,7 @@
+﻿<Solution>
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="Assembly-CSharp-Editor.csproj" />
+  <Project Path="MaxSdk.Scripts.csproj" />
+  <Project Path="DOTween.Modules.csproj" />
+  <Project Path="MaxSdk.Scripts.IntegrationManager.Editor.csproj" />
+</Solution>
